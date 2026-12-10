@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-10",
+  "status": "review draft, not final design approval",
+  "runtime": {
+    "node": "24.24.0",
+    "playwright": "1.62.1",
+    "browser": "local Chrome"
+  },
+  "checks": {
+    "source_logo_backgrounds_english_fonts_byte_identical": true,
+    "skill_frontmatter_validator": "passed",
+    "component_review_pages": 8,
+    "english_short_pages": 1,
+    "arabic_short_pages": 1,
+    "dom_overflow_issues": 0,
+    "all_delivered_pages_visually_inspected": true,
+    "long_table": "55 unique rows retained exactly once, repeated headings, correct page numbers",
+    "oversized_paragraph": "fails instead of clipping",
+    "arabic_text": "no NULs; title and technical identifier found after Unicode NFKC normalization"
+  },
+  "limits": [
+    "New component styles and Arabic typeface are proposed extensions.",
+    "Other than tables, oversized blocks require content split.",
+    "Architecture component is a small DAG, not general graph/sequence layout.",
+    "No DOCX output, automatic contents or landscape layouts in v0.1."
+  ]
+}

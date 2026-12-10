@@ -1,0 +1,16 @@
+{
+  "title": "Release review",
+  "subtitle": "Sample delivery snapshot",
+  "author": "inPulse · Product team",
+  "date": "10 December 2026",
+  "language": "en",
+  "cover": false,
+  "demo": true,
+  "footer": "inPulse · Sample report · 10 December 2026",
+  "blocks": [
+    {"type": "paragraph", "text": "Nine of the twelve implemented changes passed the recorded checks. Three items need follow-up before the sample release can proceed. No production deployment is recorded."},
+    {"type": "metrics", "items": [{"label": "Implemented", "value": "12", "note": "Changes in the sample batch"}, {"label": "Verified", "value": "9", "note": "Passed recorded checks"}, {"label": "Deployed", "value": "0", "note": "Release pending"}]},
+    {"type": "table", "title": "Follow-up actions", "columns": [{"label": "Action", "width": 49}, {"label": "Owner", "width": 26}, {"label": "State", "width": 25}], "rows": [["Complete invitation checks", "QA team", {"text": "In review", "status": "review"}], ["Confirm notification credentials", "API team", {"text": "Blocked", "status": "blocked"}], ["Schedule release check", "Release owner", {"text": "Planned", "status": "planned"}]], "caption": "All content and values are illustrative, not current project status."},
+    {"type": "callout", "tone": "decision", "title": "Release decision", "text": "Hold the sample release until the outstanding checks are complete and the notification test can run."}
+  ]
+}

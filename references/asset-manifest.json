@@ -1,0 +1,106 @@
+{
+  "source": "User-supplied PDFs and original embedded DOCX/font kit; originals extracted unchanged. Arabic fonts are additions.",
+  "arabicFont": {
+    "source": "https://github.com/google/fonts/tree/main/ofl/ibmplexsansarabic",
+    "downloaded": "2026-12-10",
+    "license": "assets/fonts/ibmplexsansarabic-LICENSE.txt",
+    "status": "proposed addition, not present in supplied brand"
+  },
+  "files": [
+    {
+      "path": "assets/brand/image1.png",
+      "sha256": "500e36e38e77d92ff9d34720e59f467476219d51ab780856ab4114b2949eeb24",
+      "bytes": 354317
+    },
+    {
+      "path": "assets/brand/image2.png",
+      "sha256": "306a95d6be840de2d55849f1c62df3639fef31f1f4be5d14341d531d257bcfa2",
+      "bytes": 97401
+    },
+    {
+      "path": "assets/brand/image3.png",
+      "sha256": "2209fb4dc171ec8660267d3b456250b15166c68de45c70bf05548222290f426f",
+      "bytes": 33858
+    },
+    {
+      "path": "assets/fonts/DM_Sans_Bold.ttf",
+      "sha256": "b94ccfc94e1358535d0d3b4fa148ab0318c0286e27a9c2d19eac6a9ce13084ca",
+      "bytes": 56784
+    },
+    {
+      "path": "assets/fonts/DM_Sans_Regular.ttf",
+      "sha256": "7d024130c6c0f44f99006bc4bbe3890b1552ac5c3db1113564cff9976dbe944e",
+      "bytes": 56856
+    },
+    {
+      "path": "assets/fonts/dmsans-LICENSE.txt",
+      "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+      "bytes": 4482
+    },
+    {
+      "path": "assets/fonts/IBMPlexSansArabic-Bold.ttf",
+      "sha256": "691e0c891a38637ae6bbdb69700f8042cb0724a137bee615068ffdb92244f61f",
+      "bytes": 246992
+    },
+    {
+      "path": "assets/fonts/ibmplexsansarabic-LICENSE.txt",
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+      "bytes": 4456
+    },
+    {
+      "path": "assets/fonts/IBMPlexSansArabic-Regular.ttf",
+      "sha256": "6f611412270a132bbac838da9259d4c68569b4175f3b3b8fa3fa36a30b56dab9",
+      "bytes": 235924
+    },
+    {
+      "path": "assets/fonts/Playfair_Display_Bold.ttf",
+      "sha256": "7d505b5f6c92727c7e6713c6dc40d1af2e558f7c4061eca9aaf4e3666ee7fb21",
+      "bytes": 194928
+    },
+    {
+      "path": "assets/fonts/Playfair_Display_Regular.ttf",
+      "sha256": "2b6135db4dc03b75fcdf942cc33c52654e209a45e3ec28cf2231cab5ea46e1d8",
+      "bytes": 194556
+    },
+    {
+      "path": "assets/fonts/playfairdisplay-LICENSE.txt",
+      "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+      "bytes": 4449
+    },
+    {
+      "path": "assets/report-preview.png",
+      "sha256": "bd0373f161fe5ef50e7d6108efb43a6d60e95e186e3606244d42fef528f7eef4",
+      "bytes": 162953
+    },
+    {
+      "path": "assets/source-references/inpulse_Brand_Guidelines_Part_1.pdf",
+      "sha256": "735421e1c1b8a00e5851d952dc30b7aa8c4f5ada5e1c58bf4136703a616f39b6",
+      "bytes": 5731971
+    },
+    {
+      "path": "assets/source-references/inpulse_Brand_Guidelines_Part_2.pdf",
+      "sha256": "84d9399fcb05f9b7d1529ef74482431cc9e861171296446657dc0dd658fe09a3",
+      "bytes": 3161830
+    },
+    {
+      "path": "assets/source-references/inpulse_Branded_Template.docx",
+      "sha256": "959b15c810ec2ddbb6910c5cd808b76a0ce3a554be018807a0daceec059152e5",
+      "bytes": 520329
+    },
+    {
+      "path": "assets/source-references/inpulse_Branded_Template.pdf",
+      "sha256": "b579a78ab79b5ce3969126a31ac3fb7bbb0e81f52ccd27f7921992f2959309db",
+      "bytes": 148866
+    },
+    {
+      "path": "assets/source-references/inpulse_Final_Template_Kits_with_Editable_Files.pdf",
+      "sha256": "b9de67d1e1e47f3c984928699d83a1ef5b16b7945be2f383e87d7cfd7d31e573",
+      "bytes": 5248257
+    },
+    {
+      "path": "assets/source-references/inpulse_Template_Preview.png",
+      "sha256": "7738e7620bbe550db4b1d2a54cbd7fff8f854f3bfa5612b5d1fe9ed242758c95",
+      "bytes": 66409
+    }
+  ]
+}

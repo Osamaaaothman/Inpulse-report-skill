@@ -1,0 +1,544 @@
+{
+  "title": "Report component library",
+  "subtitle": "Review draft 0.1 · Illustrative content only",
+  "author": "inPulse · Report system",
+  "date": "10 December 2026",
+  "language": "en",
+  "cover": true,
+  "demo": true,
+  "footer": "inPulse · Component review · Sample data",
+  "blocks": [
+    {
+      "type": "pageTitle",
+      "eyebrow": "01 · Compact report",
+      "text": "Release review",
+      "subtitle": "10 December 2026 · Sample delivery snapshot"
+    },
+    {
+      "type": "paragraph",
+      "text": "The sample release has nine verified changes and three items awaiting follow-up. No production deployment is recorded in this example."
+    },
+    {
+      "type": "metrics",
+      "items": [
+        {
+          "label": "Implemented",
+          "value": "12",
+          "note": "Changes in the sample batch"
+        },
+        {
+          "label": "Verified",
+          "value": "9",
+          "note": "Passed the recorded checks"
+        },
+        {
+          "label": "Deployed",
+          "value": "0",
+          "note": "Production release pending"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "What needs attention",
+      "level": 2
+    },
+    {
+      "type": "table",
+      "columns": [
+        {
+          "label": "Item",
+          "width": 44
+        },
+        {
+          "label": "State",
+          "width": 22
+        },
+        {
+          "label": "Next action",
+          "width": 34
+        }
+      ],
+      "rows": [
+        [
+          "Profile form",
+          {
+            "text": "Verified",
+            "status": "done"
+          },
+          "Include in release notes"
+        ],
+        [
+          "Invitation flow",
+          {
+            "text": "In review",
+            "status": "review"
+          },
+          "Complete browser checks"
+        ],
+        [
+          "Notification delivery",
+          {
+            "text": "Blocked",
+            "status": "blocked"
+          },
+          "Confirm test credentials"
+        ]
+      ],
+      "caption": "Synthetic records for visual review; not current project status."
+    },
+    {
+      "type": "callout",
+      "tone": "decision",
+      "title": "Release decision",
+      "text": "Hold the sample release until the invitation checks are complete and the notification test can run."
+    },
+    {
+      "type": "pagebreak",
+      "language": "en"
+    },
+    {
+      "type": "pageTitle",
+      "eyebrow": "02 · Text and emphasis",
+      "text": "A decision with context",
+      "subtitle": "Example: reducing duplicate submissions"
+    },
+    {
+      "type": "paragraph",
+      "text": "In this fictional review, repeated clicks can submit the same request more than once. The proposed change gives each submission a stable identifier so the API can recognize a retry."
+    },
+    {
+      "type": "heading",
+      "text": "Expected behavior",
+      "level": 2
+    },
+    {
+      "type": "list",
+      "items": [
+        "A retry returns the existing result when the same submission was already accepted.",
+        "A new submission receives a new identifier.",
+        "The interface shows a clear pending state while the request completes."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Verification sequence",
+      "level": 3
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Submit one sample request and record its identifier.",
+        "Retry it with the same identifier.",
+        "Confirm that only one record exists and both responses reference it."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "Observation",
+      "text": "The example describes a proposed behavior. It does not establish that the production API currently supports it."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Open question",
+      "text": "The retention period for submission identifiers is not defined in this example."
+    },
+    {
+      "type": "pagebreak",
+      "language": "en"
+    },
+    {
+      "type": "pageTitle",
+      "eyebrow": "03 · Tables",
+      "text": "Compare work and evidence",
+      "subtitle": "Status, ownership, dates, and numerical alignment"
+    },
+    {
+      "type": "table",
+      "title": "Sample action register",
+      "columns": [
+        {
+          "label": "Action",
+          "width": 43
+        },
+        {
+          "label": "Owner",
+          "width": 19
+        },
+        {
+          "label": "State",
+          "width": 20
+        },
+        {
+          "label": "Due",
+          "width": 18
+        }
+      ],
+      "rows": [
+        [
+          "Review invitation errors",
+          "QA team",
+          {
+            "text": "In review",
+            "status": "review"
+          },
+          "11 Dec"
+        ],
+        [
+          "Confirm test credentials",
+          "API team",
+          {
+            "text": "Blocked",
+            "status": "blocked"
+          },
+          "11 Dec"
+        ],
+        [
+          "Prepare release notes",
+          "Product team",
+          {
+            "text": "Complete",
+            "status": "done"
+          },
+          "10 Dec"
+        ],
+        [
+          "Schedule release check",
+          "Release owner",
+          {
+            "text": "Planned",
+            "status": "planned"
+          },
+          "12 Dec"
+        ]
+      ],
+      "caption": "Owners and dates are illustrative."
+    },
+    {
+      "type": "table",
+      "title": "Sample verification coverage",
+      "columns": [
+        {
+          "label": "Area",
+          "width": 46
+        },
+        {
+          "label": "Cases",
+          "width": 18
+        },
+        {
+          "label": "Passed",
+          "width": 18
+        },
+        {
+          "label": "Pending",
+          "width": 18
+        }
+      ],
+      "rows": [
+        [
+          "Account",
+          "12",
+          "12",
+          "0"
+        ],
+        [
+          "Invitations",
+          "10",
+          "8",
+          "2"
+        ],
+        [
+          "Notifications",
+          "8",
+          "5",
+          "3"
+        ],
+        [
+          "Total",
+          "30",
+          "25",
+          "5"
+        ]
+      ],
+      "numericColumns": [
+        1,
+        2,
+        3
+      ],
+      "caption": "Pending cases have no recorded outcome; they are not counted as failures.",
+      "source": "Source: synthetic component-review dataset"
+    },
+    {
+      "type": "pagebreak",
+      "language": "en"
+    },
+    {
+      "type": "pageTitle",
+      "eyebrow": "04 · Charts",
+      "text": "Show the comparison",
+      "subtitle": "Synthetic values · 7–10 December 2026"
+    },
+    {
+      "type": "chart",
+      "title": "Verified changes by area",
+      "kind": "bar",
+      "labels": [
+        "Account",
+        "Invites",
+        "Content",
+        "Settings"
+      ],
+      "series": [
+        {
+          "name": "Verified",
+          "values": [
+            6,
+            4,
+            7,
+            5
+          ]
+        }
+      ],
+      "unit": "changes",
+      "caption": "Content has the largest verified batch in this sample.",
+      "source": "Synthetic review data",
+      "compact": true
+    },
+    {
+      "type": "chart",
+      "title": "Open review items",
+      "kind": "line",
+      "labels": [
+        "7 Dec",
+        "8 Dec",
+        "9 Dec",
+        "10 Dec"
+      ],
+      "series": [
+        {
+          "name": "Open items",
+          "values": [
+            14,
+            11,
+            8,
+            6
+          ]
+        }
+      ],
+      "unit": "items",
+      "caption": "Open items fell from 14 to 6 over the sample period.",
+      "source": "Synthetic review data",
+      "compact": true
+    },
+    {
+      "type": "pagebreak",
+      "language": "en"
+    },
+    {
+      "type": "pageTitle",
+      "eyebrow": "05 · Architecture",
+      "text": "Explain the system boundary",
+      "subtitle": "Illustrative topology · Not the current inPulse architecture"
+    },
+    {
+      "type": "architecture",
+      "title": "Request and background-work flow",
+      "nodes": [
+        {
+          "id": "client",
+          "label": "Client app",
+          "detail": "Shows request status"
+        },
+        {
+          "id": "api",
+          "label": "API service",
+          "detail": "Validates and accepts work"
+        },
+        {
+          "id": "store",
+          "label": "Data store",
+          "detail": "Persists accepted requests"
+        },
+        {
+          "id": "worker",
+          "label": "Job worker",
+          "detail": "Runs deferred tasks"
+        }
+      ],
+      "edges": [
+        {
+          "from": "client",
+          "to": "api",
+          "label": "HTTPS request"
+        },
+        {
+          "from": "api",
+          "to": "store",
+          "label": "Read / write"
+        },
+        {
+          "from": "api",
+          "to": "worker",
+          "label": "Deferred work",
+          "dashed": true
+        }
+      ],
+      "caption": "Solid connectors show request/data interactions; the dashed connector represents deferred work."
+    },
+    {
+      "type": "heading",
+      "text": "Reading the flow",
+      "level": 2
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "The client sends a request and receives its accepted state.",
+        "The API validates the request and saves the relevant record.",
+        "Work that does not need an immediate response runs separately."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "title": "Scope",
+      "text": "This overview omits infrastructure and authentication details to focus on the relationships being explained."
+    },
+    {
+      "type": "pagebreak",
+      "language": "en"
+    },
+    {
+      "type": "pageTitle",
+      "eyebrow": "06 · Technical detail and figures",
+      "text": "Keep evidence readable",
+      "subtitle": "A short contract example and the supplied visual reference"
+    },
+    {
+      "type": "code",
+      "title": "Illustrative response",
+      "label": "HTTP 202 · application/json",
+      "language": "json",
+      "text": "{\n  \"requestId\": \"demo-request-042\",\n  \"state\": \"accepted\",\n  \"statusUrl\": \"/requests/demo-request-042\"\n}",
+      "caption": "Example contract only; this endpoint is not claimed to exist."
+    },
+    {
+      "type": "figure",
+      "title": "Original template preview",
+      "src": "assets/source-references/inpulse_Template_Preview.png",
+      "alt": "Three supplied inPulse template pages showing a cover, text page, and image page with the original brand waves.",
+      "caption": "Supplied inPulse reference: logo, page backgrounds, typography, and footer waves."
+    },
+    {
+      "type": "pagebreak",
+      "language": "ar"
+    },
+    {
+      "type": "pageTitle",
+      "eyebrow": "07 · نموذج عربي",
+      "text": "مراجعة الإصدار",
+      "subtitle": "10 ديسمبر 2026 · بيانات توضيحية"
+    },
+    {
+      "type": "paragraph",
+      "text": "يتضمن هذا المثال تسعة تغييرات تم التحقق منها وثلاثة تغييرات تحتاج إلى متابعة. لا يمثّل المحتوى الحالة الفعلية للمشروع، ولا يثبت نشر أي تغيير على بيئة الإنتاج."
+    },
+    {
+      "type": "metrics",
+      "items": [
+        {
+          "label": "تم التنفيذ",
+          "value": "12",
+          "note": "تغييرًا في الدفعة التوضيحية"
+        },
+        {
+          "label": "تم التحقق",
+          "value": "9",
+          "note": "تغييرات اجتازت الفحوص المسجلة"
+        },
+        {
+          "label": "تم النشر",
+          "value": "0",
+          "note": "الإصدار ما زال قيد الانتظار"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "columns": [
+        {
+          "label": "البند",
+          "width": 42
+        },
+        {
+          "label": "الحالة",
+          "width": 24
+        },
+        {
+          "label": "الخطوة التالية",
+          "width": 34
+        }
+      ],
+      "rows": [
+        [
+          "نموذج الحساب",
+          {
+            "text": "تم التحقق",
+            "status": "done"
+          },
+          "إضافته إلى ملاحظات الإصدار"
+        ],
+        [
+          "دعوات المستخدمين",
+          {
+            "text": "قيد المراجعة",
+            "status": "review"
+          },
+          "استكمال فحوص المتصفح"
+        ],
+        [
+          "تسليم الإشعارات",
+          {
+            "text": "متوقف",
+            "status": "blocked"
+          },
+          "تأكيد بيانات الاختبار"
+        ]
+      ],
+      "caption": "جميع الحالات والأرقام في هذه الصفحة توضيحية."
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "مثال على معرّف تقني داخل النص: "
+        },
+        {
+          "text": "demo-request-042",
+          "code": true
+        },
+        {
+          "text": "، مع إبقاء عنوان "
+        },
+        {
+          "text": "API",
+          "ltr": true
+        },
+        {
+          "text": " واضح الاتجاه."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "decision",
+      "title": "القرار المقترح",
+      "text": "تأجيل الإصدار التوضيحي إلى حين اكتمال المراجعة وإتاحة اختبار الإشعارات."
+    }
+  ]
+}

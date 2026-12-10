@@ -1,0 +1,15 @@
+{
+  "name": "inpulse-report",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Reference-backed inPulse PDF components, review draft",
+  "dependencies": {
+    "playwright": "1.62.1"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Osamaaaothman/Inpulse-report-skill.git"
+  }
+}

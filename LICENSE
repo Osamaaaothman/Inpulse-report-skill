@@ -1,0 +1,76 @@
+The Change Cue Employee-Only License
+Version 1.0 — 10 December 2026
+
+Copyright (c) 2026 The Change Cue. All rights reserved, except for third-party
+materials governed by their own licenses as described below.
+
+1. Covered materials
+
+This license applies to the original inpulse-report skill instructions, renderer
+code, report components, templates and other original materials in this repository
+(the "Materials"). Third-party materials are governed by Section 6.
+
+2. Eligible users and permission
+
+Permission to install, execute, use, copy and modify the Materials is granted only
+to individuals who are current employees of The Change Cue, and only while acting
+within their employment duties for The Change Cue. This permission is limited,
+non-exclusive and non-transferable. Modified copies may be shared internally only
+with other eligible employees for the same purpose, with this license and all
+applicable notices preserved.
+
+Contractors, consultants, customers, former employees and other non-employees are
+not included in this grant. They require separate written permission from
+The Change Cue before using the Materials.
+
+3. Restrictions
+
+Except as separately authorized in writing by The Change Cue or permitted under
+applicable third-party licenses or mandatory law, users may not:
+
+- Use the Materials for personal projects or work for another organization.
+- Sell, sublicense, publish or redistribute the Materials or modified versions
+  outside The Change Cue, or provide them as a hosted service to non-employees.
+- Grant access or usage rights under this license to non-employees.
+- Remove or obscure copyright, attribution or license notices.
+
+Publication of this repository by The Change Cue's authorized representatives does
+not grant a general license to use the Materials. Rights arising under GitHub's
+applicable platform terms are not limited by this license; they do not expand the
+employee-use permission stated above.
+
+4. Reports produced with the Materials
+
+Eligible employees may create and share rendered reports for authorized
+The Change Cue business, including with authorized external recipients. Recipients
+do not need to be employees merely to read those reports. This provision does not
+grant recipients a license to the skill, source templates, renderer or component
+library. User-supplied report content remains subject to its own rights.
+
+5. End of permission
+
+The permission ends when employment with The Change Cue ends or the user breaches
+this license. The user must then stop using the Materials and remove copies from
+personal devices and accounts, except records that must be retained by law.
+Company-controlled records remain governed by The Change Cue's policies.
+
+6. Third-party materials
+
+Fonts and other identifiable third-party materials, including any material adapted
+from unslop, retain their original licenses. Those licenses control the relevant
+third-party material and adaptations where applicable; this employee-only license
+does not reduce rights granted under those licenses. See THIRD_PARTY_NOTICES.md
+and the license files in assets/fonts/.
+
+7. Trademarks
+
+No general trademark license is granted. The Change Cue and inPulse names, logos
+and branding may be used only as needed for the authorized company work described
+above, unless separately permitted in writing.
+
+8. Warranty and liability
+
+The Materials are provided "AS IS", without warranties of any kind, to the extent
+permitted by applicable law. To the same extent, The Change Cue and contributors
+are not liable for damages arising from use of the Materials. This provision does
+not exclude rights or liabilities that cannot lawfully be excluded.

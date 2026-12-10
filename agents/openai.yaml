@@ -1,0 +1,4 @@
+interface:
+  display_name: "inpulse-report"
+  short_description: "Create concise PDFs using the inPulse report system"
+  default_prompt: "Use $inpulse-report to create a concise branded PDF report from the facts I provide."
