@@ -35,6 +35,14 @@ requirements and render examples/short-report.json to verify the installation.
 
 The bundled Codex GitHub installer can install a root-level skill with `--path . --name inpulse-report`. Do not copy only `SKILL.md`; the fonts, artwork, references, and renderer are required.
 
+If a root-level installation uses the bundled installer's Git fallback, verify that `agents`, `assets`, `examples`, `references`, and `scripts` are present. If only root files were copied and the installed directory contains `.git`, complete its checkout before rendering:
+
+```sh
+git -C /path/to/installed/inpulse-report sparse-checkout disable
+```
+
+This step is only for that incomplete Git checkout; a complete Skills CLI or ZIP installation does not need it.
+
 For a manual Codex installation, place the full folder in `$CODEX_HOME/skills/inpulse-report`, or the personal skills directory used by your Codex installation. The bundled Codex installer defaults to `~/.codex/skills/inpulse-report` when `CODEX_HOME` is unset. Skills CLI may use a shared skills location; use its listing rather than assuming both installers choose the same path.
 
 ## Prepare PDF generation
